@@ -1,0 +1,10 @@
+/bin/
+/.venv/
+/data*/
+/config.json
+.env
+*.cookies
+*.log
+.DS_Store
+**/.DS_Store
+**/__pycache__/

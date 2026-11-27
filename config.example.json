@@ -1,0 +1,17 @@
+{
+  "listen": "127.0.0.1:8080",
+  "data_dir": "data",
+  "detector_type": "mediapipe",
+  "detector_url": "http://127.0.0.1:8765",
+  "ffmpeg": "ffmpeg",
+  "allow_file_sources": false,
+  "allow_private_networks": true,
+  "admin_user": "admin",
+  "admin_password": "",
+  "secure_cookie": false,
+  "segment_seconds": 2,
+  "segment_max_age_seconds": 120,
+  "clip_max_age_hours": 168,
+  "max_media_bytes": 10737418240,
+  "demo": false
+}

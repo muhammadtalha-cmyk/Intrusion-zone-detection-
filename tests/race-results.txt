@@ -1,0 +1,11 @@
+?   	intrusionguard/cmd/intrusionguard	[no test files]
+?   	intrusionguard/internal/config	[no test files]
+?   	intrusionguard/internal/model	[no test files]
+?   	intrusionguard/internal/store	[no test files]
+?   	intrusionguard/web	[no test files]
+ok  	intrusionguard/internal/api	4.478s
+ok  	intrusionguard/internal/camera	1.015s
+ok  	intrusionguard/internal/detector	1.019s
+ok  	intrusionguard/internal/recorder	1.062s
+ok  	intrusionguard/internal/source	(cached)
+ok  	intrusionguard/internal/zones	1.015s

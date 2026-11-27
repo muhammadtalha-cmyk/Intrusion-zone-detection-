@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Run Go unit tests
+        run: CGO_ENABLED=0 go test -buildvcs=false -mod=vendor ./...
+
+      - name: Build binary
+        run: ./scripts/build.sh
+
+      - name: Run end-to-end integration test
+        run: python3 tests/e2e.py

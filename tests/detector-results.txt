@@ -1,0 +1,5 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794466243.193501    1141 task_runner.cc:85] GPU suport is not available: INTERNAL: ; RET_CHECK failure (mediapipe/gpu/gl_context_egl.cc:84) egl_initializedUnable to initialize EGL
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Person detector: http://127.0.0.1:50495
+PASS bundled model loads, CPU inference on blank full frame, normalized JSON contract, invalid-JPEG rejection

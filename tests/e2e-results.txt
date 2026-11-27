@@ -1,0 +1,10 @@
+PASS login and anonymous API rejection
+PASS capture and independent recording online
+PASS persisted confirmed event and active alarm
+PASS original-resolution H.264 clip, HTTP range, thumbnail and acknowledgement
+PASS zone edit without stopping camera
+PASS SSE resync and concurrent second-camera add/delete
+PASS runtime disable/re-enable and stream test
+PASS viewer read-only enforcement
+{"time":"2026-11-12T11:44:27.055746417+05:00","level":"INFO","msg":"server ready","listen":"127.0.0.1:57353","detector":"mock"}
+PASS graceful shutdown

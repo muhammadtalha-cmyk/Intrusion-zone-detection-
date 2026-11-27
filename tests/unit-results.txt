@@ -1,0 +1,43 @@
+?   	intrusionguard/cmd/intrusionguard	[no test files]
+?   	intrusionguard/internal/config	[no test files]
+?   	intrusionguard/internal/model	[no test files]
+?   	intrusionguard/internal/store	[no test files]
+?   	intrusionguard/web	[no test files]
+=== RUN   TestAuthRolesAndValidation
+--- PASS: TestAuthRolesAndValidation (0.26s)
+=== RUN   TestSafeMediaPath
+--- PASS: TestSafeMediaPath (0.00s)
+PASS
+ok  	intrusionguard/internal/api	0.267s
+=== RUN   TestTrackerIdentityAndExpiry
+--- PASS: TestTrackerIdentityAndExpiry (0.00s)
+PASS
+ok  	intrusionguard/internal/camera	0.003s
+=== RUN   TestHTTPContract
+--- PASS: TestHTTPContract (0.00s)
+PASS
+ok  	intrusionguard/internal/detector	0.009s
+=== RUN   TestRetentionAgeBudgetAndPinnedEvidence
+--- PASS: TestRetentionAgeBudgetAndPinnedEvidence (0.00s)
+PASS
+ok  	intrusionguard/internal/recorder	0.002s
+=== RUN   TestURLValidation
+--- PASS: TestURLValidation (0.00s)
+=== RUN   TestJPEGReader
+--- PASS: TestJPEGReader (0.00s)
+PASS
+ok  	intrusionguard/internal/source	0.002s
+=== RUN   TestPointInPolygon
+--- PASS: TestPointInPolygon (0.00s)
+=== RUN   TestOverlapAndIgnore
+--- PASS: TestOverlapAndIgnore (0.00s)
+=== RUN   TestSchedules
+--- PASS: TestSchedules (0.00s)
+=== RUN   TestStateMachine
+--- PASS: TestStateMachine (0.00s)
+=== RUN   TestConsecutiveAndDwell
+--- PASS: TestConsecutiveAndDwell (0.00s)
+=== RUN   TestValidation
+--- PASS: TestValidation (0.00s)
+PASS
+ok  	intrusionguard/internal/zones	0.004s
